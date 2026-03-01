@@ -1,0 +1,72 @@
+:root { --max: 980px; }
+
+* { box-sizing: border-box; }
+body { 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    line-height: 1.5; 
+}
+
+a { 
+    color: inherit; 
+}
+
+.container { 
+    max-width: var(--max); 
+    margin: 0 auto; 
+    padding: 16px; 
+}
+
+nav { 
+    display: flex; 
+    gap: 16px; 
+    padding: 16px; 
+    border-bottom: 1px solid #ddd; 
+}
+
+nav a {
+    text-decoration: none; 
+    padding: 8px 10px; 
+    border-radius: 8px; 
+    transition: background 0.3s;
+}
+
+nav a:hover { 
+    background: #f2f2f2; 
+}
+
+.hero { 
+    padding: 32px 0; 
+}
+
+.card { 
+    border: 1px solid #ddd; 
+    border-radius: 16px; 
+    padding: 16px; 
+    margin: 12px 0; 
+}
+
+.footer { 
+    border-top: 1px solid #ddd; 
+    padding: 16px; 
+    margin-top: 32px; 
+    font-size: 14px; 
+}
+
+.grid { 
+    display: grid; 
+    gap: 12px; 
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+button, input, textarea { 
+    font: inherit; 
+    padding: 10px; 
+    border-radius: 10px; 
+    border: 1px solid #ccc; 
+}
+
+button { 
+    cursor: pointer; 
+    background: #007BFF;
+}

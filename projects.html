@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Rúben</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav class="container">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="container">
+        <h1>Projects</h1>
+
+        <div class="card">
+            <h2>Portfolio v1</h2>
+            <p>Static website built with HTML/CSS and hosted on GitHub Pages.</p>
+            <ul>
+            <li>Multi-page navigation</li>
+            <li>Responsive layout</li>
+            <li>Clean structure</li>
+            </ul>
+            <p><a href="#">Live demo (soon)</a> · <a href="#">GitHub repo (soon)</a></p>
+        </div>
+
+        <div class="card">
+            <h2>Next: To-Do App</h2>
+            <p>JavaScript project coming next.</p>
+        </div>
+    </main>
+
+    <footer class="container footer">
+    <p>© <span id="year"></span> Rúben</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear;
+    </script>
+
+</body>
+                    
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Rúben</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+
+<body>
+
+<nav class="container">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main class="container">
+    <h1>Contact</h1>
+
+    <div class="card">
+        <p>Email: <a href="mailto:azevedo2001ruben@gmail.com">azevedo2001ruben@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/yourusername">github.com/yourusername</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/ruben-azevedo-2bb0911b9/">Ruben Azevedo</a></p>
+        
+    </div>
+
+    <div class="card">
+        <h2>Quick message</h2>
+        <form>
+            <label>Name</label><br />
+            <input type="text" placeholder="Your name" /><br /><br />
+            <label>Message</label><br />
+            <textarea rows="5" placeholder="Your message"></textarea><br /><br />
+            <button type="button">Send (demo)</button>
+        </form>
+        <p style="font-size:14px;opacity:.8;">This form is just a demo for now.</p>
+    </div>
+</main>
+
+<footer class="container footer">
+    <p>© <span id="year"></span> Rúben</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

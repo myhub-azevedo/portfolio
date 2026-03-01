@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <!-- PAGE TITLE -->
+    <title>Rúben | Portfolio</title>
+    <!-- PAGE TITLE -->
+     
+    <!-- LINK TO EXTERNAL CSS FILE -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- LINK TO EXTERNAL CSS FILE -->
+
+</head>
+
+<body>
+
+    <!------- NAVIGATION BAR -------->
+    <nav class="container">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    </nav>
+    <!------- NAVIGATION BAR -------->
+
+
+    <!------------ HERO SECTION ------------->
+    <header class="container hero">
+        <h1>Hi, I’m Rúben.</h1>
+        <p>I’m building my path from operations → Data Centers → Cloud/DevOps.</p>
+        <div class="card">
+            <strong>Current focus:</strong> HTML, CSS, Git + first projects.
+        </div>
+    </header>
+    <!------------ HERO SECTION ------------->
+
+
+    <!------------- MAIN CONTENT ---------------->
+    <main class="container">
+        <h2>What you’ll find here</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Projects</h3>
+                <p>Small builds that prove skills, not talk.</p>
+                <a href="projects.html">See projects →</a>
+            </div>
+            <div class="card">
+                <h3>Contact</h3>
+                <p>Links and ways to reach me.</p>
+                <a href="contact.html">Contact me →</a>
+            </div>
+        </div>
+    </main>
+    <!------------- MAIN CONTENT ---------------->
+
+
+    <!--------- FOOTER ---------->
+    <footer class="container footer">
+    <p>© <span id="year"></span> Rúben</p>
+    </footer>
+    <!--------- FOOTER ---------->
+
+
+    <!-- SET THE CURRENT YEAR IN THE FOOTER -->
+    <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
